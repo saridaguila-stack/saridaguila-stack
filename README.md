@@ -1,16 +1,19 @@
-## Hi there 👋
 
-<!--
-**saridaguila-stack/saridaguila-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👤 Perfil Personal: Sarid Guzman del Aguila
 
-Here are some ideas to get you started:
+¡Hola! Esta es mi información personal y las cosas que más me gustan:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📋 Datos Generales
+*   **Nombre:** Sarid Guzman del Aguila
+*   **Edad:** 11 años (en 2026)
+*   **Escuela:** IBFK
+
+### 🎮 Mis Hobbies y Gustos
+*   **Videojuegos:** Me encantan los videojuegos, especialmente los de **terror** 👻.
+*   **Deportes:** Mi deporte favorito es el **futbol** ⚽.
+*   **Cine:** Disfruto mucho ver películas de terror.
+*   **Arte:** ¡Me gusta mucho **dibujar**! 🎨
+*   **Bebida favorita:** Nada mejor que un vaso de **agua de jamaica** 🌺.
+
+### 🐾 Mi Mascota
+*   Tengo **1 perro** que me acompaña.
